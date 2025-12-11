@@ -1,0 +1,42 @@
+# Core dependencies
+fire==0.6.0
+numpy==1.26.4
+pillow==10.3.0
+safetensors==0.4.3
+tokenizers==0.19.1
+torch==2.3.0
+torchaudio==2.3.0
+torchvision==0.18.0
+tqdm==4.66.4
+transformers==4.41.2
+
+# API and web server
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+pydantic==2.5.0
+
+# Experiment tracking
+wandb==0.16.0
+
+# Kaggle API (for downloading datasets)
+kaggle>=1.5.15
+
+# Testing
+pytest==7.4.3
+pytest-cov==4.1.0
+
+# Optional optimizations
+# bitsandbytes==0.41.3  # For 4-bit quantization (uncomment if needed)
+# flash-attn==2.4.2  # For FlashAttention (requires CUDA, uncomment if needed)
+
+# Data processing
+pandas==2.1.4
+
+# Evaluation metrics
+nltk==3.8.1
+
+# Development
+black==23.12.0
+flake8==6.1.0
+mypy==1.7.1
